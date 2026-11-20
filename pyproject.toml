@@ -1,0 +1,12 @@
+[tool.poetry]
+name = "vp-demo-ops-scripts"
+version = "0.1.0"
+description = "Demo internal ops scripts for VulnPilot. Old versions are pinned on purpose."
+authors = ["VulnPilot demo"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.9"
+jinja2 = "2.11.2"
+pyyaml = "5.3"
+requests = "2.25.0"
